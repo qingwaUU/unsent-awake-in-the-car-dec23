@@ -1,24 +1,23 @@
-"""Take Lunch — one-sentence unsent text entry.
+"""Somebody's Little Brother — one-sentence unsent text entry.
 
 Prints the exact entry, asserts it fits the 240-character cap as a
 single line ending in a single terminal period, and writes it to
 /output/entry.txt when that path is writable (falling back silently
 to stdout-only otherwise).
 
-The angle: not a deathbed or an ex, just a coworker who quietly
-noticed. A sticky note kept in a wallet for three years is the
-concrete object; embarrassment is why the thanks was never sent;
-the final clause is the reversal — she was the only one who saw.
+The angle: not a deathbed or an ex, just an older sibling who moved
+out years ago. A library card in mom's junk drawer is the concrete
+object; the ache saved for the final clause is not missing a person
+so much as missing who you got to be next to them.
 """
 
 import os
 
-# Exact entry, 193 characters (cap 240), one sentence.
+# Exact entry, 130 characters (cap 240), one sentence.
 ENTRY = (
-    "hey, your post-it that just said take lunch is still in my "
-    "wallet three years later, and I never thanked you because I "
-    "was embarrassed you were the only one at work who noticed I "
-    "wasn't eating."
+    "hey, I found your old library card in mom's junk drawer this "
+    "morning and just stood there missing being somebody's little "
+    "brother."
 )
 
 
